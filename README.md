@@ -1,0 +1,2 @@
+# Inkapsulyatsiya-masalalari
+Masalalar yechimi
